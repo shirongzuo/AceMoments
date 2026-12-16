@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Xcode 构建产物 / 用户状态
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# 示例视频不入库
+sample1.MOV
